@@ -15,8 +15,8 @@ The project demonstrates the practical implementation of Object-Oriented Program
 
 | No. | Student Name | Roll Number |
 |---|---|---|
-| 1 | [M Inshaal Abbas] | [25F-0787] |
-| 2 | [M Taha Arif] | [25F-0625] |
+| 1 | M Inshaal Abbas | 25F-0787 |
+| 2 | M Taha Arif | 25F-0625 |
 
 3. Technologies Used
 
