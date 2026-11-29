@@ -1,7 +1,7 @@
 
 LOCKER HEIST
 Object Oriented Programming Semester Project
-FAST-NUCES Faisalabad-Chiniot Campus
+FAST-National University of Computer and Emerging Sciences
 
 1. Project Introduction
 
